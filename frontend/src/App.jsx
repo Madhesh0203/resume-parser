@@ -44,9 +44,7 @@ function App() {
         <section className="glass-card overflow-hidden">
           <div className="grid gap-8 px-6 py-8 md:grid-cols-[1.15fr_0.85fr] md:px-10 md:py-10">
             <div className="space-y-6">
-              <span className="inline-flex rounded-full bg-accent/10 px-3 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-accent">
-                Phase 1 Resume Parsing
-              </span>
+
               <div className="space-y-4">
                 <h1 className="max-w-2xl text-4xl font-extrabold tracking-tight text-ink md:text-5xl">
                   Lightweight resume parsing for PDF and DOCX uploads.
@@ -56,7 +54,7 @@ function App() {
                   for candidate data without using any paid API.
                 </p>
               </div>
-              <div className="grid gap-3 sm:grid-cols-3">
+              <div className="grid gap-3 sm:grid-cols-2">
                 <div className="rounded-2xl bg-slate-950 px-4 py-4 text-white">
                   <p className="text-xs uppercase tracking-[0.18em] text-slate-400">
                     Input
@@ -70,12 +68,6 @@ function App() {
                   <p className="mt-2 text-lg font-semibold text-ink">
                     Structured JSON
                   </p>
-                </div>
-                <div className="rounded-2xl bg-warm/10 px-4 py-4 ring-1 ring-warm/20">
-                  <p className="text-xs uppercase tracking-[0.18em] text-warm">
-                    Ready for later
-                  </p>
-                  <p className="mt-2 text-lg font-semibold text-ink">Ollama</p>
                 </div>
               </div>
             </div>
